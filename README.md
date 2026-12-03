@@ -1,4 +1,4 @@
-# Indian House Price Prediction
+# American House Price Prediction
 
 A beginner-friendly machine learning project that predicts residential property prices from carpet area and a listed price-related feature using **Linear Regression**.
 
